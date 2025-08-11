@@ -12,7 +12,7 @@ namespace Control
 {
     public partial class Agregar_Proveedores : Form
     {
-       
+
         private CapaaccesoAgregar_Proveedores _capaaccesoAgregar_Proveedores;
         public Agregar_Proveedores()
         {
@@ -37,12 +37,17 @@ namespace Control
 
         private void Agregar_Click(object sender, EventArgs e)
         {
-            Agregar_Proveedores proveedoresForm = new Agregar_Proveedores();
-            proveedoresForm.Proveedores = Proveedores.Text;
-            proveedoresForm.RFC = RFC.Text;
-            proveedoresForm.Direccion = textDireccion.Text;
-            proveedoresForm.Contacto = textContacto.Text;   
-            proveedoresForm.Telefono = textTelefono.Text;
+            /* Agregar_Proveedores proveedoresForm = new Agregar_Proveedores();
+             proveedoresForm.Proveedores = Proveedores.Text;
+             proveedoresForm.RFC = textireccion.Text;
+             proveedoresForm.Direccion = textireccion.Text;
+             proveedoresForm.Contacto = textContacto.Text;   
+             proveedoresForm.Telefono = textTelefono.Text;*/
+        }
+
+        private void RFC_TextChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }

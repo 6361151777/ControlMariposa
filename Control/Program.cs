@@ -1,4 +1,4 @@
-namespace Control
+namespace Gastos
 {
     internal static class Program
     {
